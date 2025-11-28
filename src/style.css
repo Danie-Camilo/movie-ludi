@@ -1,0 +1,154 @@
+@import "tailwindcss";
+@import "tailwindcss/preflight";
+@import "tailwindcss/utilities";
+
+:root {
+  --color-bg-principal: #032541;
+  --color-bg-secundario: #021b2f;
+  --color-verde: #5bd163;
+  --color-blanco: #ffffff;
+  --color-texto-secundario: #78c796;
+  --fuente-principal: "Sofia Sans", sans-serif;
+  --body-padding: 30px;
+  --scrollbar-track: #032541;
+  --scrollbar-thumb: #10b981;
+  --scrollbar-thumb-hover: #059669;
+}
+
+body,
+html {
+  margin: auto;
+  box-sizing: border-box;
+  background-color: var(--color-bg-principal);
+  font-family: var(--fuente-principal);
+  font-size: 16px;
+  color: var(--color-blanco);
+}
+
+h1 {
+  font-family: var(--fuente-principal);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--color-blanco);
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  font-family: var(--fuente-principal);
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--color-blanco);
+  margin-bottom: 0.5rem;
+}
+
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--fuente-principal);
+  color: var(--color-verde);
+}
+
+.trailer-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+
+  background: linear-gradient(to top, #021322b0 10%, transparent 80%);
+}
+
+.hero-info {
+  position: absolute;
+  bottom: 50px;
+  left: 20px;
+  z-index: 100;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+*::-webkit-scumbusbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 5px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  height: 8px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: #1f2937;
+  border-radius: 4px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #10b981;
+  border-radius: 4px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background-color: #059669;
+}
+.upcoming-title {
+  position: relative;
+  display: inline-block;
+  padding-left: 2rem; 
+  margin-bottom: 0.4rem; 
+  font-size: 2rem; 
+  font-weight: 700; 
+  color: #ffffff;
+}
+
+
+.upcoming-title::after {
+  content: "";
+  position: absolute;
+  left: 2rem; 
+  bottom: 0px; 
+  height: 5px;
+  width: 0;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #1ce783, #4deaff);
+  transition: width 0.3s ease;
+}
+
+
+.upcoming-title:hover::after {
+  width: 40px; 
+}
